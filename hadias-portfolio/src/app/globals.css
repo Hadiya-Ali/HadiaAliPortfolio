@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  /* Main background */
+  --color-bg: #16131F; /* Back in Black */
+
+  /* Secondary surfaces / cards */
+  --color-deep: #4A3F4B; /* Funkie Friday */
+
+  /* Primary accent */
+  --color-green: #806C79; /* Moonscape */
+
+  /* Highlights / buttons / badges */
+  --color-mint: #C1A0AC; /* Decanting */
+
+  /* Main text */
+  --color-text: #F0D9E4; /* Mountain Heather */
+
+  /* Muted text */
+  --color-muted: #F0D9E4C7;
+
+  /* Glass cards / panels */
+  --color-panel: #4A3F4B42;
+
+  /* Borders / dividers */
+  --color-line: #C1A0AC3D;
+
+  --background: var(--color-bg);
+  --foreground: var(--color-text);
+}
+
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0px rgba(193, 160, 172, 0);
+    border-color: var(--color-line);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(193, 160, 172, 0.35);
+    border-color: var(--color-mint);
+  }
+}
+
+.tool-card {
+  animation: glow 2.5s ease-in-out;
+}
