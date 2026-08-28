@@ -8,10 +8,8 @@ const embeddedTools = [
   "Prototyping",
 "Mobile App Design",
   "Web Design",
-  "Dashboard Design",
   "Responsive Design",
   "Accessibility",
-  "Interaction Design",
    "Bilingual UX",
   "Dark & Light Modes"
   
