@@ -35,13 +35,13 @@ export default function EmbeddedPage() {
             <div>
               <div className="mb-6 h-1 w-24 bg-[var(--color-green)]" />
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.28em] text-[var(--color-mint)] sm:text-sm sm:tracking-[0.5em]">
-                Frontend Web Developer
+                FRONTEND & FULL-STACK DEVELOPER
               </p>
               <h1 className="max-w-3xl text-4xl font-black leading-none text-white sm:text-5xl lg:text-6xl">
-                From Interfaces to Experiences
+                From Interfaces to Full-Stack Experiences
               </h1>
               <p className="mt-7 max-w-2xl text-base leading-8 text-[var(--color-muted)]">
-                Frontend Developer focused on creating responsive and intuitive web experiences using modern technologies.
+                Building responsive, intuitive web applications by bringing together modern frontend technologies, backend functionality, and thoughtful user experiences.
               </p>
               
             </div>

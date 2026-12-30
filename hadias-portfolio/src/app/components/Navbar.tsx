@@ -3,7 +3,7 @@ import { ResumeDownload } from "../components/ResumeDownload";
 const navItems = [
   { label: "Home", href: "/" },
   { label: "UIUX", href: "/UIUX" },
-  { label: "Frontend Web Dev", href: "/FrontendWeb" },
+  { label: "Web Developer", href: "/FrontendWeb" },
 ];
 
 export function Navbar() {

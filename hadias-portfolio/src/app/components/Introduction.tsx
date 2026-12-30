@@ -5,11 +5,7 @@ import Link from "next/link";
 export function Introduction() {
 
 
-  const roles = [
-    { label: "Frontend Web Dev", href: "/FrontendWeb" },
-    { label: "UIUX", href: "/UIUX" },
-    
-  ];
+  
   return (
     <section id="about" className="relative overflow-hidden pb-16 pt-8 sm:pb-24">
       <div className="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 lg:grid-cols-[0.92fr_1.08fr] lg:px-10">
@@ -64,22 +60,12 @@ interactive interfaces while ensuring accessibility, consistency, and smooth exp
 </p>
           <p className="mt-5 max-w-2xl text-base leading-8 text-[var(--color-muted)]">
            I am eager to further 
-deepen my frontend expertise, work on complex real-world products, and continue improving my skills in building scalable, 
+deepen my frontend and fullstack knowledge, work on complex real-world products, and continue improving my skills in building scalable, 
 high-quality user interfaces 
           </p>
          
 
-          <div className="mt-9 grid gap-4 sm:grid-cols-3">
-            {roles.map((item) => (
-              <Link
-                key={item.label}
-                href={item.href}
-                className="border border-[var(--color-line)] bg-[#b0e4cc0f] px-5 py-4 text-sm font-bold text-[var(--color-mint)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-mint)] hover:bg-[var(--color-mint)]/10"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
+          
         </div>
       </div>
     </section>

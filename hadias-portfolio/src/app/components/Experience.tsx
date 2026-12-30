@@ -36,7 +36,7 @@ export function Experience() {
           </h2>
 
           <p className="mt-7 max-w-xl text-base leading-8 text-[var(--color-muted)]">
-            I have a strong interest in UI/UX design and frontend development, where I enjoy creating clean, intuitive, and user-centered interfaces.
+            I have a strong interest in UI/UX design, frontend and fullstack web development, where I enjoy creating clean, intuitive, and user-centered interfaces.
           </p>
         </div>
 
